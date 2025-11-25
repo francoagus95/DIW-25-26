@@ -1,0 +1,46 @@
+:root {
+    --ancho: 1920px;
+    --alto: 1080px;
+    --tercio: calc(var(--ancho)/3);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100dvh;
+}
+
+.image {
+    background-image: url(./inazuma-eleven-victory-road-xbox-series-x-s-microsoft-store-cover.jpg);
+    background-repeat: no-repeat;
+
+    width: var(--ancho);
+    height: var(--alto);
+
+    position: relative;
+
+}
+.image::before, .image::after {
+    content: '';
+    background-image: inherit;
+    width: var(--tercio);
+    height: inherit;
+    position: absolute;
+    background-repeat: no-repeat;
+}
+
+.image::before {
+    background-position-x: left;
+    left: 0;
+    filter: grayscale();
+}
+
+.image::after {
+    background-position-x: right;
+    right: 0;
+    filter: sepia();
+}
