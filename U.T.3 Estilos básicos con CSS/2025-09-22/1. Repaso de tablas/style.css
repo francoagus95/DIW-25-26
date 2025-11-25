@@ -1,0 +1,20 @@
+:root{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+table,th,td{
+    border: solid 0.1rem black;
+    border-collapse: collapse;
+}
+
+thead,tfoot{
+    background-color: green;
+    color: white;
+}
+
+th::first-letter{
+    text-transform: uppercase;
+    color: red;
+    font-size: 2rem;
+}

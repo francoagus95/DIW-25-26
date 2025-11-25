@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="tDivMensajes" class="button" data-mensajes-pendientes="0">Mensajes</div>
+
+    <script>
+        const nDiv = document.getElementById('tDivMensajes');
+        // nDiv.setAttribute('data-mensajes-pendientes',1);
+        nDiv.dataset.mensajesPendientes = 0;
+        
+        let contador = 0;
+        
+        setInterval(
+            () => nDiv.dataset.mensajesPendientes = ++contador
+            , 2000
+        );
+
+    </script>
+</body>
+</html>

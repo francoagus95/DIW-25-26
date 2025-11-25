@@ -1,0 +1,74 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    height: 100dvh;
+    display: grid;
+    grid-template-areas: 
+        'juego    juego cloud         cloud'
+        'juego    juego sephiroth sephiroth'
+        'tifa tifa  playstation   barret'
+        'squareenix aerith aerith barret'
+    ;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+}
+
+.juego {
+    background-color: grey;
+    background-image: linear-gradient(black,grey);
+    grid-area: juego;
+    color: white;
+    text-align: center;
+    place-content: center;
+
+    &>.titulo {
+        font-size: 3rem;
+    }
+    &>.description {
+        color: rgba(255, 255, 255, 0.678);
+    }
+}
+
+.cloud {
+    padding: 5px;
+    grid-area: cloud;
+    background-color: lightgrey;
+    background-image: linear-gradient(to right, lightgrey, darkgrey);
+    &>.titulo{
+        font-size: 2rem;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    &>.subtitulo{
+        color: rgba(0, 0, 0, 0.747);
+        font-size: 1.35rem;
+        font-weight: bold;
+    }
+}
+.sephiroth {
+    grid-area: sephiroth;
+}
+.tifa {
+    grid-area: tifa;
+}
+.playstation {
+    grid-area: playstation;
+}
+.barret {
+    grid-area: barret;
+}
+.squareenix {
+    grid-area: squareenix;
+}
+.aerith {
+    grid-area: aerith;
+}

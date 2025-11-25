@@ -1,0 +1,113 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    height: 100dvh;
+    display: grid;
+    grid-template-areas: 
+        'resultado resultado resultado resultado'
+        'siete     ocho      nueve     resta'
+        'cuatro    cinco     seis      suma'
+        'uno       dos       tres      producto'
+        'cero      igual   igual   division'
+    ;
+
+    /* grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(5,1fr); */
+    background-color: black;
+    gap: 10px;
+    padding: 10px;
+}
+.numero, .operador {
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 3rem;
+    text-align: center;
+    place-content: center;
+    
+}
+.resultado {
+    border-radius: 10px;
+    background-color: white;
+    font-weight: bold;
+    font-size: 3rem;
+    text-align: right;
+    place-content: center;
+    padding: 10px;
+    grid-area: resultado;
+}
+
+.numero {
+    background-color: grey;
+    &.n-0 {
+        grid-area: cero;
+    }
+    &.n-1 {
+        grid-area: uno;
+    }
+    &.n-2 {
+        grid-area: dos;
+    }
+    &.n-3 {
+        grid-area: tres;
+    }
+    &.n-4 {
+        grid-area: cuatro;
+    }
+    &.n-5 {
+        grid-area: cinco;
+    }
+    &.n-6 {
+        grid-area: seis;
+    }
+    &.n-7 {
+        grid-area: siete;
+    }
+    &.n-8 {
+        grid-area: ocho;
+    }
+    &.n-9 {
+        grid-area: nueve;
+    }
+}
+
+.operador {
+    background-color: red;
+    &.resta {
+        grid-area: resta;
+    }
+    &.suma {
+        grid-area: suma;
+    }
+    &.producto {
+        grid-area: producto;
+    }
+    &.division {
+        grid-area: division;
+    }
+    &.igual {
+        grid-area: igual;
+    }
+}
+
+@media screen and (min-width: 451px) {
+    body {
+        grid-template-areas: 
+        'resultado resultado resultado resultado resultado'
+        'seis      siete     ocho      nueve     cero'
+        'uno       dos       tres      cuatro    cinco'
+        'suma      suma      resta     producto  division'
+        'suma      suma      igual     igual     igual'
+        ;
+        /* grid-template-columns: repeat(5,1fr); */
+    }
+}

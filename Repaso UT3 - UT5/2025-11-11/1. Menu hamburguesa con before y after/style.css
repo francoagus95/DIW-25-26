@@ -1,0 +1,116 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+
+    /* Estados semánticos */
+    
+    --color-exito: #10B981;      
+    /* Verde → Éxito / Correcto */
+    
+    --color-peligro: #EF4444;    
+    /* Rojo → Peligro / Error */
+    
+    --color-advertencia: #F59E0B;
+    /* Amarillo → Advertencia / Precaución */
+    
+    --color-info: #3B82F6;       
+    /* Azul → Información / Neutro *
+
+    /* Texto y fondos neutros */
+    
+    --color-fondo-claro: #F3F4F6;  
+    /* Gris muy claro → Fondo */
+    
+    --color-fondo-oscuro: #1F2937; 
+    /* Gris oscuro → Fondo/Encabezados */
+    
+    --color-texto: #111827;        
+    /* Gris muy oscuro → Texto principal */
+    
+    --color-texto-claro: #6B7280;  
+    /* Gris medio → Texto secundario *
+
+    /* Accentos o resaltados */
+    
+    --color-acento-1: #8B5CF6;  
+    /* Violeta */
+    
+    --color-acento-2: #EC4899;  
+    /* Rosa */
+
+    --color-acento-3: #F97316;  
+    /* Naranja */
+}
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100dvh;
+    background-color: #F3F4F6;
+}
+
+.header-app{
+    background-color: var(--color-fondo-oscuro);
+    color: var(--color-fondo-claro);
+    display: flex;
+
+    .header-app__title{
+        flex: 1 1 0;
+        text-align: center;
+        text-transform: uppercase;
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
+}
+
+.header-app__menu{
+    border: solid 2px red;
+    position: relative;
+    width: 2rem;
+    height: 2rem;
+    align-items: center;
+    &::before {
+        content:'';
+        top: 10%;
+        left: 10%;
+        position: absolute;
+        border-top: solid 0.25rem var(--color-fondo-claro);
+        border-bottom: solid 0.25rem var(--color-fondo-claro);
+        width: calc(80%);
+        height: 45%;
+    }
+
+    :has(.switcher-menu-app:checked) &::before{
+        border-bottom: none; 
+    }
+    
+    &::after {
+        content: '';
+        top: 10%;
+        left: 10%;
+        position: absolute;
+        border-bottom: solid 0.25rem var(--color-fondo-claro);
+        width: calc(80%);
+        height: 75%;
+    }
+}
+.switcher-menu-app:not(:checked) + .menu-app {
+    display: none;
+}
+
+.switcher-menu-app:checked + nav{
+    display: block;
+}
+
+@media screen and (min-width: 640px) {
+    .menu-app>ul {
+        display: flex;
+        list-style: none;
+    }
+}

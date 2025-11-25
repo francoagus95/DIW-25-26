@@ -1,0 +1,62 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100dvh;
+    display: grid;
+    background-color: black;
+}
+
+.spinner{
+    display: grid;
+    place-items: center;
+}
+
+.spin {
+    position: absolute;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    
+    animation-name: movimiento-spin;
+    animation-duration: 1.25s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+    animation-timing-function: linear;
+}
+
+.spin-red {
+    width: 200px;
+    border-top:solid 10px #ff7c7c;
+    border-right: solid 10px transparent;
+}
+
+.spin-green {
+    width: 150px;
+    border-top:solid 10px #90ee90;
+    border-left: solid 10px transparent;
+    animation-direction: reverse;
+}
+
+.spin-blue {
+    width: 100px;
+    border-top:solid 10px #add8e6;
+    border-right: solid 10px transparent;
+
+}
+
+@keyframes movimiento-spin {
+    from {
+        rotate: 0deg;
+    }
+    to{
+        rotate: 360deg;
+    }
+}

@@ -1,0 +1,47 @@
+:root {
+    font-size: 15px;
+}
+
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+.box {
+    width: 10rem;
+    height: 10rem;
+}
+
+.box-blue {
+    background-color: blue;
+    transition-duration: 1.25s;
+    transition-timing-function: ease;
+    transition-property: background-color;
+    transition-delay: 1000ms;
+}
+
+.box-blue:hover{
+    width: 20rem;
+    background-color: red;
+}
+
+fieldset {
+    font-size: 2rem;
+}
+
+input[type = 'radio'] {
+    accent-color: green;
+    font-size: 0.8em;
+    transform: scale(1.25);
+}
+
+input[type='radio']:checked + label {
+    color: darkgreen;
+}
+
+label {
+    font-size: 0.8em;
+    transition-duration: 0.5s;
+    color: purple;
+}

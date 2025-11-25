@@ -1,0 +1,54 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100dvh;
+    color: #f397e7;
+    background-image: url(./animated-wallpaper-240x320px-acegif-53.gif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+body:has(.tChkMenu:focus) {
+    overflow: hidden;
+}
+
+header {
+    border: solid;
+    display: flex;
+
+    :first-child {
+        flex: 1 1 0;
+    }
+}
+
+
+nav {
+    position: absolute;
+    width: 100dvw;
+    top: 0;
+    left: -100dvw;
+    background-color: #0000ffa8;
+    color: #ffffff;
+    transition-duration: 1000ms;
+    transition-property: left;
+
+    ul {
+        width: 25%;
+        background-color: #0000ff;
+    }
+}
+
+.tChkMenu:focus + nav {
+    display: block;
+    left: 0dvw;
+}
+

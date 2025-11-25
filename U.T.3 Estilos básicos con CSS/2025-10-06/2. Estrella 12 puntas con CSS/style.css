@@ -1,0 +1,41 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    --lado: 200px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100dvh;
+    display: grid;
+    place-content: center;
+}
+
+.estrella {
+    border: solid 20px blue;
+    height: var(--lado);
+    width: var(--lado);
+    position: relative;
+}
+
+.estrella::before,.estrella::after {
+    content: '';
+    position: absolute;
+    border: inherit;
+    height: 100%;
+    width: 100%;
+    box-sizing: unset;
+    left: -20px;
+    top: -20px;
+}
+.estrella::before {
+    rotate: 30deg;
+}
+.estrella::after {
+    rotate: 60deg;
+}

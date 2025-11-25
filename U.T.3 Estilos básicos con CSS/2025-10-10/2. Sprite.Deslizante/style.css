@@ -1,0 +1,27 @@
+:root {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 48px;
+}
+
+*,*::before,*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+}
+
+.crono {
+    border: solid;
+    height: 90px;
+    width: 90px;
+    background-image: url(./unnamed.png);
+    background-position-x: -810px;
+}
+
+.text {
+    color: red;
+    min-height: 200dvh;
+}

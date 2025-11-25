@@ -1,0 +1,9 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    color: orangered;
+    background-image: url(./images/halloween-pumpkins--11101.jpg);
+    background-size: cover;
+}

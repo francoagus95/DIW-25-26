@@ -1,0 +1,60 @@
+/* Los elementos que empiezan por : se denominan pseudoclases */
+/* Los elementos que empiezan por :: se denominan pseudoelementos */
+
+:root {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px; /* Tamaño base para los cálculos con rem */
+}
+
+body {
+    background-color: beige;
+    border: solid  5px red;
+    margin: 0;
+    padding: 1rem;
+}
+
+h1,h2 {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+h1 {
+    color: gold;
+    background-color: black;
+    font-size: 2.5rem;
+    border: solid 0.25rem black;
+    padding: 1rem;
+    border-style: solid;
+    border-width: 0.25rem;
+    border-color: black;
+}
+h2 {
+    color: darkgreen;
+    font-size: 1.8rem;
+}
+
+/* Anchor o Ancla */
+a {
+    text-decoration: none;
+    color: red;
+}
+/* Cuando el ratón está encima */
+a:hover {
+    color: violet;
+    background-color: darkmagenta;
+    font-weight: bold;
+}
+
+a:visited{
+    color: darkred;
+}
+/*  Cuando está seleccionado por ejemplo con 'tab' */
+a:focus {
+    text-decoration: underline; 
+    border: none;
+    outline: none;
+}
+/*  */
+a:active {
+    font-size: 3rem;
+}

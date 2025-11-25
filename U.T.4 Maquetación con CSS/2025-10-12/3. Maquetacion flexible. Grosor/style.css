@@ -1,0 +1,80 @@
+/* la maquetación flexible siempre es una relación padre e hijo */
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+ 
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+}
+
+nav.menu-1 {
+    margin: 1rem 0 1rem 0;
+    background-color: lightblue;
+}
+
+nav.menu-1 ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+}
+
+nav.menu-1 li {
+    flex: 1 1 0;
+    text-align: center;
+}
+
+nav.menu-1 a {
+    text-decoration: none;
+    color: inherit;
+}
+
+main {
+    border: solid;
+    display: flex;
+    padding: 1rem 0 1rem 0;
+}
+
+article {
+    border: solid;
+    /* Grosor en la dirección principal */
+    flex-basis: 0;
+    /* Como se reparte el espacio que sobra del padre en l direccion principal */
+    flex-grow: 1; 
+    /* Como se reduce cada hijo en la dirección principal si faltase espacio */
+    flex-shrink: 1;
+}
+/* 
+article:last-child {
+    flex-shrink: 1000;
+} */
+
+nav.menu-2 {
+    margin: 1rem 0 1rem 0;
+    background-color: rosybrown;
+}
+
+nav.menu-2 ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    gap: 5px;
+}
+
+nav.menu-2 li {
+    /* border: solid; */
+    text-align: center;
+    flex: 1 1 0;
+}
+
+nav.menu-2 a {
+    text-decoration: none;
+    color: inherit;
+    border: solid 5px white;
+}

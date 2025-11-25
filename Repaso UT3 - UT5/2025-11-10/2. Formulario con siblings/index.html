@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module">
+        // document.querySelector('button')
+        //      .addEventListener('click', _ => {
+        //          document.querySelector('form').submit();
+        //      });
+    </script>
+</head>
+<body>
+    <form action="">
+        <header>Autentificación de usuario</header>
+        <hr>
+        <label for="tEmail">Usuario (email): </label>
+        <input type="email" name="email" id="tEmail" required>
+        <div class="error">Introduzca un correo válido</div>
+        <label for="tPass">Contraseña: </label>
+        <input type="password" name="password" id="tPass" required minlength="8">
+        <div class="error">Introduzca una contraseña válida</div>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

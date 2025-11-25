@@ -1,0 +1,79 @@
+:root {
+    font-size: 32px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100dvh;
+    display: flex;
+}
+
+header {
+    background-color: black;
+    place-content: center;
+    text-align: center;
+    color: white;
+    flex:  1 1 0;
+}
+
+main {
+    flex: 5 1 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+}
+
+article {
+    flex: 1 1 0;
+    position: relative;
+    justify-items: center;
+
+    &>div {
+        background-color: white;
+        position: absolute;
+        height: 100px;
+        width: 100px;
+    
+        text-align: center;
+    
+        place-content: center;
+        bottom: 50px;
+    }
+}
+
+
+.carrito {
+    background-image: url(./imagenes/carrito.jpg);
+    background-position: center;
+    background-size: 85dvh;
+}
+
+.chica {
+    background-image: url(./imagenes/chica.jpg);
+    background-position: center;
+    background-size: 180dvh;
+}
+
+.gato {
+    background-image: url(./imagenes/gato.jpg);
+    background-position: 40%;
+    background-size: 140dvh;
+}
+
+.tranvia {
+    background-image: url(./imagenes/tranvia.jpeg);
+    background-position: 77.5%;
+    background-size: 150dvh;
+}
+
+.papiroflexia {
+    background-image: url(./imagenes/papiroflexia.jpg);
+    background-position: center;
+    background-size: 100dvh;
+}

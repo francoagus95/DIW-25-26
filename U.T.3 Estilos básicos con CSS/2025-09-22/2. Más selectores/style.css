@@ -1,0 +1,72 @@
+/* Simepre vamos a empezar con este bloque de código*/
+:root{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+/* El asterisco representa todas las etiquetas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+    background-color: lightblue;
+}
+
+h1 {
+    border: solid 10px black;
+    margin: 2rem;
+    width: 20rem;
+}
+
+/* #: Selector de id */
+#parrafo1 {
+    color: chocolate;
+}
+/* .: Selector de clase */
+.parrafo_negrita {
+    font-weight: bold;
+    font-style: italic; /* cursiva,letras inclinadas */
+}
+/* Esto de ser sociopata */
+p#parrafo1.parrafo_negrita{
+    color: darkviolet;
+    text-decoration: line-through;
+    text-transform: capitalize;
+}
+
+*.parrafo_negrita {
+    color: darkmagenta;
+    text-decoration: underline;
+}
+
+p{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Un espacio entre dos selectores indica descendencia */
+div p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*  >: Representa la relacioon hijo */
+div>p {
+    color: darkred;
+}
+/* +: Representa el primer hermano (adjacent siblings) */
+#parrafo2+p {
+    color: red;
+}
+/* ~: Representa los hermanos siguientes */
+#parrafo5~p{
+    color: forestgreen;
+}
+/* []: Representan un atributo */
+[disabled] {
+    color: transparent;
+}
+[data-inventado="no"] {
+    font-size: 0.5rem;
+}

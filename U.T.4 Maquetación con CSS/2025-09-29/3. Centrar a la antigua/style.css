@@ -1,0 +1,41 @@
+.caja-externa {
+    background-color: blue;
+    width: 400px;
+    height: 400px;
+    position: relative;
+}
+
+.caja-interna {
+    background-color: yellow;
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    inset: 0;
+    margin: auto;
+}
+.circulo-externo {
+    background-color: red;
+    width: 400px;
+    height: 400px;
+    position: relative;
+    border-radius: 50%;
+}
+
+.circulo-interno {
+    background-color: black;
+    width: 200px;
+    height: 200px;
+    border-radius: inherit;
+    position: absolute;
+    inset: 0;
+    margin: auto;
+}
+.circulo-interno-2{
+    background-color: black;
+    width: 200px;
+    height: 200px;
+    border-radius: inherit;
+    position: absolute;
+    inset: 0;
+    margin: auto;
+}

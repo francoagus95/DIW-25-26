@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --color-fondo: grey;
+            --ancho-galeria: 420px;
+            --ancho-borde: 10px;
+        }
+
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            min-height: 100dvh;
+            background-color: var(--color-fondo);
+        }
+
+        .galeria {
+            border: solid var(--ancho-borde) black;
+            width:calc( var(--ancho-galeria) + 2 * var(--ancho-borde));
+            height: calc( var(--ancho-galeria) / 16 * 9 + 2 * var(--ancho-borde) );
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            overflow-x: auto;
+        }
+
+        img {
+            width: var(--ancho-galeria);
+            /* aspect-ratio: 16/9; */
+            position: sticky;
+            top: 0;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1>Paneles random de manga</h1>
+
+    <div class="galeria">
+        <img src="./imagenes/berserk-manga-1.jpg.webp" alt="panel 1" title="BERSERK">
+        <img src="./imagenes/derxuox-d37ad7bd-789c-42b0-ae8d-54ea707c6ecf.jpg" alt="panel 2" title="SPIRITUS">
+        <img src="./imagenes/does-boruto-have-any-manga-pages-that-compare-to-other-v0-g59ju0wr0t8e1.jpg" alt="panel 3" title="CHAINSAW MAN">
+        <img src="./imagenes/i-just-love-all-these-deku-vs-shigaraki-panels-but-i-cant-v0-vh4puaq9eoid1.jpg" alt="panel 4" title="BOKU NO HERO | MY HERO ACADEMIA">
+        <img src="./imagenes/i-made-some-simple-dandadan-wallpapers-out-of-manga-panels-v0-rz7D79UlAK_GJy2vl5OhpviGERRbN6a7-tic4sF0CLk.webp" alt="panel 5" title="DANDADAN">
+    </div>
+</body>
+</html>

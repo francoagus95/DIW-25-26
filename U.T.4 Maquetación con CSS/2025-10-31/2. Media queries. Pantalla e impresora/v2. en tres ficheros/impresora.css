@@ -1,0 +1,10 @@
+:root {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body {
+    color: orangered;
+    background-image: url(./images/halloween-pumpkins--11101.jpg);
+    background-size: cover;
+    background-position: center;
+    margin: 25mm 30mm 20mm 30mm;
+}

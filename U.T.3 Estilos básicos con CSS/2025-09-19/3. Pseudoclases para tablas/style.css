@@ -1,0 +1,44 @@
+:root{
+    font-size: 32px;
+}
+
+table,td,th {
+    border: solid 2px black;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 0.25rem;
+}
+
+/* tr:first-child{
+    background-color: red;
+}
+
+tr {
+    background-color: yellow;
+}
+
+tr:last-child{
+    background-color: red;
+} */
+
+/* tr:nth-child(2n+1){
+    background-color: blanchedalmond;
+} */
+
+tr:nth-child(2n+1){
+    background-color: darkgrey;
+}
+tr:nth-child(2n){
+    background-color: lightgrey;
+}
+
+tr:first-child{
+    background-color: beige !important;
+}
+tr:nth-child(2n+1):hover,
+tr:nth-child(2n):hover{
+    background-color: grey;
+    font-weight: bold;
+}

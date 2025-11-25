@@ -1,0 +1,59 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100dvh;
+    background-color: green;
+}
+
+
+.boton {
+    background-image: url(./images/red_button_with_internal_light_turned_off_preview.png);
+    background-size: cover;
+    width: 200px;
+    aspect-ratio: 1;
+}
+
+.pelota {
+    background-image: url(./images/pelota-foam-forma-balon-futbol.jpg);
+    background-size: cover;
+    width: 200px;
+    aspect-ratio: 1;
+    position: absolute;
+
+    animation: movimiento-pelota 10s ease 0s infinite normal both;
+}
+.parada {
+    animation-play-state: paused;
+}
+
+@keyframes movimiento-pelota {
+    0% {
+        rotate: 0deg;
+        left: 10%;
+        top: 50%;
+    }
+    33% {
+        rotate: 90deg;
+        left: 80%;
+        top: 10%;  
+    }
+    66% {
+        rotate: 180deg;
+        left: 50%;
+        top: 70%;  
+    }
+    100% {
+        rotate: 360deg;
+        left: 10%;
+        top: 50%;
+    }
+}

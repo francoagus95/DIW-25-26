@@ -1,0 +1,47 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 48px;
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+    display: grid;
+    place-content: center;
+}
+
+.button {
+    border-radius: 40px;
+    background-color: gray;
+    padding: 20px 80px 20px 40px;
+    color: white;
+    display: grid;
+    place-content: center;
+    position: relative;
+}
+
+.button::before{
+    /* Círculo rojo */
+    display: inline-block;
+    background-color: red;
+    border-radius: 50%;
+    width: 1.25em;
+    height: 1.25em;
+    position: absolute;
+    box-sizing: unset;
+    margin: auto;  
+    top: 10px;
+    right: 10px;
+    /* Texto */
+    content: attr(data-mensajes-pendientes);
+    font-size: 0.75em;
+    /* Posicion */
+    display: grid;
+    place-content: center;
+}
+

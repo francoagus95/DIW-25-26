@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DanDaDan</title>
+
+    <style>
+        :root {
+            --ancho: 1920px;
+            --alto: 1080px;
+            --tercio: calc(var(--ancho)/3);
+        }
+        *,*::before,*::after {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            min-height: 100dvh;
+        }
+
+        .okarun {
+            width: var(--ancho);
+            height: var(--alto);
+            background-image: url(./dandadan_okarun_header.png);
+            position: relative;
+        }
+
+        .okarun::before, .okarun::after {
+            content: '';
+            background-image: inherit;
+            width: var(--tercio);
+            height: inherit;
+            position: absolute;
+            background-repeat: no-repeat;
+        }
+
+        .okarun::after{
+            background-position-x: right;
+            right: 0;
+            filter:sepia();
+        }
+        .okarun::before {
+            background-position-x: left;
+            left: 0;
+            /* Para poner el filtro en el centro */
+            /* background-position-x: center ;
+            inset: 0;
+            margin: auto; */
+            filter: grayscale();
+        }
+
+    </style>
+</head>
+<body>
+    <div class="okarun"></div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+:root {
+    font-size: 16px;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    border: solid 0.4rem  chartreuse;
+    min-height: 100dvh;
+}
+
+.contenedor {
+    background-color: salmon;
+    height: 100px;
+    width: 100px;
+}
+
+.contenedor-uno {
+    background-color: red;
+    height: 100px;
+    width: 50%;
+}
+.contenedor-dos {
+    background-color: green;
+    height: 100px;
+    width: 50%;
+}
+.contenedor-tres {
+    background-color: lightblue;
+    margin-top: 50px;
+    font-size: 2em;
+}
+.contenedor-tres>.h1 {
+    font-size: 2em;
+}
+.contenedor-tres>.h2 {
+    font-size: 1.5em;
+}
+.contenedor-tres>.p {
+    font-size: 1em;
+}

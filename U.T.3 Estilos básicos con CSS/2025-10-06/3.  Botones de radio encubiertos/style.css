@@ -1,0 +1,56 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+}
+
+* ,*::before,*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+    background-color: pink;
+    display: grid;
+    place-content: center;
+}
+
+input[type=radio]{
+    appearance: none;
+    border: solid 2.5px red;
+    width: 2rem;
+    height: 1rem;
+    border-radius: 20px;
+    position: relative;
+}
+input[type=radio]:checked{
+    border: solid 2.5px green;
+    width: 2rem;
+    height: 1rem;
+    border-radius: 20px;
+    transition-duration: 1000ms;
+}
+
+input[type=radio]::before{
+    content: '';
+    position: absolute;
+    background-color: red;
+    background-image: url(./descarga\ \(1\).jfif);
+    background-size: cover;
+    width: 0.75rem;
+    height: 0.75rem;
+    top: 0.075rem;
+    left: 0.1rem;
+    border-radius: 50%;
+    transition-duration: 1000ms;
+}
+
+input[type=radio]:checked::before{
+    content: '';
+    position: absolute;
+    background-image: url(./descarga.jfif);
+    top: 0.075rem;
+    left: 1rem;
+    transition-duration: 1000ms;
+}

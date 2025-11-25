@@ -1,0 +1,112 @@
+/* General o Tamaño XS */
+:root {
+    --color-verde-oscuro: #006400; /* DarkGreen */
+    --color-bosque: #228B22; /* ForestGreen */
+    --color-verde-medio: #3CB371; /* MediumSeaGreen */
+    --color-mar: #20B2AA; /* LightSeaGreen */
+    --color-oliva: #6B8E23; /* OliveDrab */
+    --color-lima: #32CD32; /* LimeGreen */
+    --color-primavera: #00FF7F; /* SpringGreen */
+    --color-menta: #98FF98; /* MintCream */
+    --color-verde-claro: #90EE90; /* LightGreen */
+    --color-chartreuse: #7FFF00; /* Chartreuse */
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    main {
+        flex: 1 1 0;
+    }
+    /* display: grid;
+    grid-template-rows: auto 1fr auto; */
+
+}
+
+nav, aside {display: none;}
+
+.header-app {
+    background-color: #006400;
+    color: var(--color-verde-claro);
+    padding: 0.5rem;
+    display: flex;
+
+    .title {
+        flex: 1 1 0;
+        text-align: center;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .login {
+        background-color: var(--color-bosque);
+        color: inherit;
+        border: none;
+        border-radius: 50%;
+        width: 2rem;
+        height: 2rem;
+        overflow: hidden;
+
+        &[-data-session=closed]::before {
+            content: '';
+            display: block;
+            width: 2rem;
+            height: 2rem;
+            background-image: url(./svg-user-icon-picture--freesvgorg44928.png);
+            background-repeat: no-repeat;
+            background-size: contain;
+        }
+
+        &[-data-session=opened]::before {
+            content: attr(-data-username);
+        }
+    }
+}
+
+footer {
+    background-color: var(--color-verde-oscuro);
+    color: var(--color-verde-claro);
+    text-align: center;
+}
+
+/* Tamaño S */
+@media screen and (width >= 640px) {
+    .header-app .login[-data-session=opened] {
+        width: auto;
+        border-radius: 1rem;
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+        &::before {
+            content: attr(-data-firstname) " " attr(-data-lastname);
+        }
+    }
+}
+
+/* Tamaño M */
+@media screen and (width >= 768px) {
+    
+}
+
+/* Tamaño L */
+@media screen and (width >= 1024px) {
+    main {
+        overflow-y: scroll;
+    }
+}
+
+/* Tamaño XL */
+@media screen and (width >= 1280px) {
+    
+}
+
+/* Tamaño XXL */
+@media screen and (width >= 1536px) {
+    
+}

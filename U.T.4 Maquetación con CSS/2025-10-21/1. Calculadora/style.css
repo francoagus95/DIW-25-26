@@ -1,0 +1,132 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+}
+
+*,*::before,*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+body {
+    min-height: 100dvh;
+    background-color: black;
+    display: grid;
+    padding: 10px;
+    gap: 10px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+
+
+div {
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    place-content: center;
+
+    &.resultado {
+        background-color: #ffffff;
+        color: #000000;
+        grid-column-end: span 4;
+        text-align: end;
+        padding: 10px;
+    }
+
+    &.eNum {
+        background-color: grey;
+    }
+
+    &.eOperator {
+        background-color: #ff0000;
+
+        &.eIgual {
+            grid-column-end: span 2;
+        }
+    }
+}
+
+
+@media screen and (min-width: 451px) {
+    body {
+        grid-template-columns: repeat(5,1fr);
+    }
+    /* fila 1 */
+    .resultado {
+        grid-column:span 5;
+        grid-row: 1;
+    }
+    .eNum{
+        /* fila 2 */
+        &.eNum6{
+            grid-column: 1;
+            grid-row: 2;
+        }
+        &.eNum7{
+            grid-column: 2;
+            grid-row: 2;
+        }
+        &.eNum8{
+            grid-column: 3;
+            grid-row: 2;
+        }
+        &.eNum9{
+            grid-column: 4;
+            grid-row: 2;
+        }
+        &.eNum0{
+            grid-column: 5;
+            grid-row: 2;
+        }
+        /* fila 3 */
+        
+        &.eNum1{
+            grid-column: 1;
+            grid-row: 3;
+        }
+        &.eNum2{
+            grid-column: 2;
+            grid-row: 3;
+        }
+        &.eNum3{
+            grid-column: 3;
+            grid-row: 3;
+        }
+        &.eNum4{
+            grid-column: 4;
+            grid-row: 3;
+        }
+        &.eNum5{
+            grid-column: 5;
+            grid-row: 3;
+        }
+    }
+    /* fila 4 */
+    .eOperator{
+        &.eSuma{
+            grid-column: 1/ span 2;
+            grid-row: 4/ span 2;
+        }
+        &.eResta{
+            grid-column: 3;
+            grid-row: 4;
+        }
+        &.eProducto{
+            grid-column: 4;
+            grid-row: 4;
+        }
+        &.eDivision{
+            grid-column: 5;
+            grid-row: 4;
+        }
+        /* fila 5 */
+        &.eIgual{
+            grid-column:span 3;
+            grid-row: 5;
+        }
+    }
+}

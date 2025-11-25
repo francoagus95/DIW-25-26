@@ -1,0 +1,57 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 48px;
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+    display: grid;
+    place-content: center;
+}
+
+.button {
+    border: solid 5px blue;
+    border-radius: 40px;
+    background-color: lightblue;
+    padding: 20px 60px;
+    color: darkblue;
+    font-weight: bold;
+    display: grid;
+    place-content: center;
+    /* Debe ponerse de forma obligatoria */
+    position: relative; 
+}
+
+.button::before, .button::after {
+    display: inline-block; /* Para que coja el valor del padre y poder usar 100% */
+    box-sizing: unset; /* Para poder usar 100% en ancho y alto*/
+    inset: 0; /* Para poder centrar automáticamente  */
+    margin: auto;
+
+    /* Debe ponerse de forma obligatoria relative en el padre y absolute en los hijos*/
+    content: '';
+    position: absolute; 
+}
+
+/* Si el ::before o el ::after no tienen content ,aún estando vacío, dentro de ellos no funcionan */
+.button::before {
+    border: solid 5px yellow;
+    border-radius: 35px;
+    width: calc(100% - 10px);
+    height: calc(100% - 10px);
+    
+}
+
+.button::after {
+    border: solid 5px red;
+    border-radius: 30px;
+    width: calc(100% - 18px);
+    height: calc(100% - 18px);
+    
+}

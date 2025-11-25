@@ -1,0 +1,33 @@
+:root {
+    font-family: 'Times New Roman', Times, serif;
+    --color-fondo: #add8e6;
+    font-size: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+    /* overflow: hidden; Desbordamiento */
+}
+
+p  {
+    text-align: justify; /* Justify: Alinea el texto a izquierda y derecha */
+    border: solid;
+    border-width: 0.4rem;
+    border-style: ridge;
+    /* border-top-color: #ff0000 ;
+    border-right-color: #008000;
+    border-bottom-color: #0000ff;
+    border-left-color: #ffff00; */
+    border-color: #ff0000 #008000 #0000ff #ffff00;
+    margin: 2.5rem 5.5rem;
+    padding: 1rem 2rem 1rem 2rem;
+    background-color: #f0ffff;
+    background-image: url('./istockphoto-1437475390-612x612.jpg');
+    
+}

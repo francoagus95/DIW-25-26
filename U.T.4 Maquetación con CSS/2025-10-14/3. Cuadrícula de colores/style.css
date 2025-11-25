@@ -1,0 +1,86 @@
+:root{
+    font-size: 32px;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+div {
+    flex: 1 1 0;
+    /* Linea 1 */
+    &.linea1{
+        display: flex;
+        flex-direction: row;
+    }
+    &.color-rojo{
+        background-color: red;
+    }
+    &.color-azul{
+        background-color: blue;
+    }
+    /* Linea 2 */
+    &.color-amarillo{
+        background-color: yellow;
+    }
+    /* Linea 3 */
+    &.linea2{
+        display: flex;
+        flex-direction: row; 
+        flex: 1.5 1.5 0;
+    }
+    /* Bloque 1 */
+    &.linea2-1{
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 0;
+    }
+    &.color-gris{
+        background-color: grey;
+        flex: 0.5 0 0;
+    }
+    &.color-chocolate{
+        background-color: chocolate;
+    }
+    &.linea2-2{
+        display: flex;
+        flex-direction: row;
+    }
+    /* Bloque 2 */
+    &.linea2-2-1{
+        display: flex;
+        flex-direction: column;
+    }
+    &.color-verde{
+        background-color: green;
+    }
+    &.color-negro{
+        background-color: black;
+        flex: 0.5 0 0;
+    }
+    /* Bloque 3 */
+    &.linea2-2-2{
+        display: flex;
+        flex-direction: column;
+    }
+    &.color-colorado{
+        background-color: darkred;
+    }
+    &.color-marron{
+        background-color: olive;
+        flex: 0.5 0 0;
+    }
+    /* Linea 4 */
+    &.color-cian{
+        background-color: cyan;
+    }
+
+}

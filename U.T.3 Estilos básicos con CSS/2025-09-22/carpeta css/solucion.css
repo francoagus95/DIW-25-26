@@ -1,0 +1,113 @@
+/*
+    SOLUCIONES A LOS EJERCICIOS DE CSS
+*/
+
+/* --- Ejercicio 1: Selectores de Etiqueta --- */
+
+body {
+    background-color: #f0f8ff; /* 1.1: Color de fondo */
+    font-family: sans-serif; /* Para el punto 1.2, aunque se aplica a todo, lo ponemos aquí */
+}
+
+p {
+    font-family: sans-serif; /* 1.2: Fuente para los párrafos */
+}
+
+h1 {
+    text-align: center; /* 1.3: Centrar H1 */
+}
+
+
+/* --- Ejercicio 2: Selector de ID --- */
+
+#articulo-principal {
+    border: 1px solid #ccc; /* 2.1: Borde para el artículo */
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+
+/* --- Ejercicio 3: Selectores de Clase --- */
+
+.parrafo-destacado {
+    font-weight: bold; /* 3.1: Párrafo en negrita */
+}
+
+.caja-secundaria {
+    background-color: #e9ecef; /* 3.2: Fondo y padding */
+    padding: 15px;
+}
+
+
+/* --- Ejercicio 4: Combinador de Hijo Directo (>) --- */
+
+.seccion-lista > ul > li {
+    color: blue; /* 4.1: Color de los LI hijos directos */
+}
+
+
+/* --- Ejercicio 5: Combinador de Hermano Adyacente (+) --- */
+
+.caja-secundaria + p {
+    font-style: italic; /* 5.1: Estilo itálico para el párrafo adyacente */
+}
+
+
+/* --- Ejercicio 6: Combinador de Hermanos Generales (~) --- */
+
+.caja-secundaria ~ p {
+    color: green; /* 6.1: Color para los párrafos hermanos */
+}
+
+/* --- Nuevos Ejercicios --- */
+
+/* Ejercicio 7: Combinador Descendente */
+.caja-combinadores p {
+    background-color: lightblue;
+}
+
+/* Ejercicio 8: Combinador de Hijo Directo (>) */
+.caja-combinadores > span {
+    border: 1px dotted red;
+}
+
+/* Ejercicio 9: Combinador de Hermano Adyacente (+) */
+.caja-combinadores span + p {
+    text-transform: uppercase;
+}
+
+/* Ejercicio 10: Combinador de Hermanos Generales (~) */
+.caja-combinadores span ~ span {
+    color: purple;
+}
+
+/* Ejercicio 11: Selector de Atributo (que empieza por) */
+a[href^="https"] {
+    color: green;
+}
+
+/* Ejercicio 12: Selector de Atributo (que termina en) */
+a[href$=".com"] {
+    text-decoration: underline;
+}
+
+/* Ejercicio 13: Selector de Atributo (que contiene) */
+img[alt*="paisaje"] {
+    border: 3px solid orange;
+}
+
+/* Ejercicio 14: Pseudoclase :nth-child(even) */
+.lista-items li:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Ejercicio 15: Pseudoclase :nth-of-type(odd) */
+.lista-items li:nth-of-type(odd) {
+    font-weight: bold;
+}
+
+/* Ejercicio 16: Pseudoclase :last-child */
+#nuevos-ejercicios .parrafo-final:last-child {
+    margin-top: 20px;
+    border-top: 1px solid black;
+}

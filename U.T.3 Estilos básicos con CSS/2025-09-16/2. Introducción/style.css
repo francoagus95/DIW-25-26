@@ -1,0 +1,19 @@
+body {
+    background-color: #ecac93;
+    background-image: url(./DLE6s_kB0rFPVykb6Rl5CuDi35zk3dz8MWsL9JQpDNg.webp);
+    color: white;
+}
+h1 {
+    font-size: 2rem;
+    text-align: center;
+}
+img {
+    width: 15%;
+}
+ul {
+    background-color: rgba(0, 255, 179, 0.404);
+    font-size: 2rem;
+    list-style-type: lower-roman;
+    list-style-position: inside;
+    
+}

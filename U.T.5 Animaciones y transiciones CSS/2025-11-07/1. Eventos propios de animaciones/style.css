@@ -1,0 +1,55 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100dvh;
+    display: grid;
+    place-content: center;
+    color: transparent;
+}
+
+.watch-needle-second {
+    animation: giro 1s linear 5;
+    transform-origin: right;
+}
+
+.ball{
+    width: 100px;
+    aspect-ratio: 1;
+    background-image: url(./sherma-silksong.gif);
+    background-size: cover;
+    border-radius: 50%;
+
+    position: absolute;
+    right: 100px;
+
+    animation: movimiento 3s ease-in 2 alternate both;
+    animation-play-state: paused;
+
+}
+
+@keyframes giro {
+    from {
+        rotate: 0turn;
+    }
+    to {
+        rotate: 1turn;
+    }
+}
+
+@keyframes movimiento {
+    from {
+        top: 10%;
+    }
+    to {
+        top: 80%;
+    }
+}

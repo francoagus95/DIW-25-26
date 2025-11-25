@@ -1,0 +1,53 @@
+:root {
+    font-family: 'Times New Roman', Times, serif;
+    /* Variables css */
+    ---color-oscuro : #00008b;
+    --color-medio: #0000ff;
+    --color-claro: #add8e6;
+    font-size: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header,footer {
+    background-color: var(---color-oscuro);
+    color: white;
+}
+
+header {
+    font-size: 1.6rem;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 0.25rem;
+}
+
+
+label[for=thisnut5]{
+    font-size: 1.5rem;
+    color: var(--color-claro);
+    rotate: 0.25turn;
+    position: absolute;
+    left: 1rem;
+}
+#thisnut5:not(:checked) + nav{
+    display: none;
+}
+#thisnut5 {
+    display: none;
+}
+nav {
+    background-color: var(--color-medio);
+}
+
+a {
+    color: var(--color-claro);
+    text-decoration: none;
+}
+
+footer {
+    text-align-last: auto;
+}
